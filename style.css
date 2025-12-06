@@ -8,94 +8,91 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-header {
+
+
+ header {
     background: #ff7b6b;
-    padding: 15px 0;
+    padding: 15px;
+    position: relative;
 }
 
 nav ul {
     display: flex;
-    justify-content:flex-start;
     align-items: center;
+    gap: 70px;
     list-style: none;
-    margin-left: 150px;
+    justify-content: start;
+     padding-left: 150px;
+     letter-spacing: 5px;
 }
 
 nav li {
-   
-    padding: 0 28px;
     font-family: "Playfair Display", serif;
-    font-size: 16px;
-       font-weight: 1000;
-   letter-spacing: 3px;
-    text-decoration: none;
-    color: black;
-    transition: .3s ease;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
     cursor: pointer;
-}
-
-.menu {
-    font-size: 22px;
-    padding-left: 50px;
+     
 }
 
 .menu img {
-    width: 28px;     
-    height: auto;
+    width: 28px;
     cursor: pointer;
-    margin-left: 20px;
 }
-
-
 
 
 .hero {
     display: flex;
-    min-height: 90vh;
     width: 100%;
+    min-height: 90vh;
 }
 
 .content {
-    width: 50%;
+    flex: 1;
     padding: 60px;
     background: linear-gradient(90deg, #fafcc4, #fbc1c3);
-      
-  
 }
 
 .content h1 {
-
-     font-family: "Montserrat", sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 48px;
-    margin-bottom: 50px;
-    margin-top: 6rem;
-    letter-spacing: 4px;
+    margin-top: 50px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
 }
 
 .content p {
-    margin-bottom: 50px;
-    line-height: 1.7;
-    font-size: 14px;
+        margin-left: 30px;
+        margin-top: 50px;
+    line-height: 1.6;
+    font-size: 16px;
+    margin-bottom: 30px;
     width: 90%;
 }
 
 button {
     background: #ff7b6b;
-    color: white;
-    padding: 12px 40px;
+    color: #fff;
+    padding: 14px 40px;
     border: none;
-    cursor: pointer;
+    width: 210px;
+   
+    height: 45px;
+    border-radius: 0px;
     font-size: 16px;
-    border-radius: 5px;
-    transition: 0.3s ease;
+    cursor: pointer;
+    transition: .3s; 
+    margin-top: 50px;
+    margin-left: 30px;
 }
 
 button:hover {
-    background: #ff5c4f;
+    background: #ff5b51;
 }
 
 .image-box {
-    width: 50%;
+    flex: 1;
 }
 
 .image-box img {
@@ -106,293 +103,400 @@ button:hover {
 
 
 
-
 .gallery-section {
     display: flex;
-    padding: 100px 80px;
+    gap: 18px;
+    padding: 70px 50px;
     background: linear-gradient(90deg, #fdf5c4, #fbbdc4, #e7b8ff);
-   
+    align-items: center;
 }
-
 
 .gallery-images {
     width: 45%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 18px;
+    gap: 15px;
+    margin-top: 70px;
+    margin-left: 40px;
 }
-
 
 .gallery-images img {
     width: 100%;
-    height: 230px;
+    height: 200px;
     object-fit: cover;
-    border-radius: 6px;
+  
 }
-
 
 #img2 {
-    grid-column: 2 / 3;
-    grid-row: 1 / 3;
-}
-#img2 img {
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-    border-radius: 6px;
+    grid-row: span 2;
 }
 
+#img2 img {
+    height: 420px;
+    width:90% ;
+}
 
 .gallery-content {
-    width: 50%;
-    padding: 60px 80px;
+    width: 40%;
     background: #ff6b6b;
-    border-radius: 8px;
+    border-radius: 1px;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin-left: 4rem;
-    margin-top: 6rem;
-    
-    height: 20rem;
+    margin-top: 100px;
+}
+.small-text{
+  
+ 
+   margin-bottom: 20px;
+   font-size: 14px;
+}
+#click{
+   font-size: 14px;
+   font-weight: 100; 
 }
 
-
-.gallery-content .small-text {
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-    opacity: .9;
-}
 
 .gallery-content h2 {
-    font-family: "Montserrat", sans-serif;
-    font-weight: 700;
-    font-size: 46px;
-    line-height: 1.1;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-bottom: 40px;
+    font-size: 43px;
+    font-family: "Montserrat";
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
 .gallery-content a {
-    font-family: "Montserrat", sans-serif;
-    font-weight: 700;
     font-size: 20px;
-    letter-spacing: 1px;
-    color: black;
     text-decoration: none;
-    display: inline-flex;
+    font-weight: 700;
+    color: black;
+    display: flex;
     align-items: center;
     gap: 10px;
 }
 
 
-@media (max-width: 900px) {
-    nav ul {
-        margin-left: 20px;
-        flex-wrap: wrap;
-    }
 
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        min-height: auto;
-    }
 
-    .content {
-        width: 100%;
-        padding: 40px;
-    }
 
-    .image-box {
-        width: 100%;
-        height: 350px;
-    }
-
-    .gallery-section {
-        flex-direction: column;
-        padding: 60px 40px;
-    }
-
-    .gallery-content {
-        width: 100%;
-        margin-left: 0;
-        height: auto;
-        margin-top: 40px;
-        padding: 45px;
-    }
-}
-
-/* -------------------- TABLET (768PX) -------------------- */
-@media (max-width: 768px) {
-
-    nav li {
-        font-size: 14px;
-        padding: 0 18px;
-        letter-spacing: 2px;
-    }
-
-    .content h1 {
-        font-size: 36px;
-        letter-spacing: 3px;
-    }
-
-    button {
-        padding: 10px 30px;
-        font-size: 15px;
-    }
-
-    .gallery-images {
-        width: 100%;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    .gallery-content h2 {
-        font-size: 30px;
-        letter-spacing: 3px;
-    }
+#closeMenu {
+    display: none;
 }
 
 
-@media (max-width: 425px) {
+nav img.menu-icon {
+    width: 28px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999;
+}
 
+
+
+
+
+
+#closeMenu {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+ 
+#closeMenu {
+    width: 28px;
+    cursor: pointer;
+    display: none; 
+}
+
+
+
+
+
+@media (min-width: 769px) {
+   
+    #closeMenu {
+        display: none !important;
+    }
+
+    #navMenu {
+        display: flex !important; 
+    }
+}
+
+@media(max-width: 768px) {
+
+
+    
     nav ul {
-        margin-left: 0;
-        justify-content: center;
+        display: none;
     }
 
-    nav li {
-        font-size: 13px;
-        padding: 0 8px;
-    }
+   
 
-    .content {
-        padding: 30px 20px;
-    }
-
-    .content h1 {
-        font-size: 30px;
-    }
-
-    .image-box {
-        height: 260px;
-    }
-
-    button {
-        padding: 10px 22px;
-        font-size: 14px;
-    }
-
-    .gallery-section {
-        padding: 40px 20px;
-    }
-
-    .gallery-images {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    #img2 {
-        grid-column: auto;
-        grid-row: auto;
-    }
-
-    .gallery-content {
-        padding: 25px;
-        text-align: center;
-        margin-top: 25px;
-    }
-
-    .gallery-content h2 {
+    #closeMenu {
+        display: none;
+        position: absolute;
+        right: 8px;
+        top: 5%;
+        transform: translateY(-50%);
         font-size: 26px;
     }
 }
 
 
-@media (max-width: 375px) {
 
+
+
+
+@media (min-width:1440px) {
+
+  
     nav li {
-        font-size: 12px;
+        font-size: 28px;
+        letter-spacing: 3px;
     }
 
+    nav ul {
+        gap: 40px;
+    }
+
+   
     .content {
-        padding: 25px;
+        padding: 120px;
     }
 
     .content h1 {
-        font-size: 26px;
-        margin-top: 2rem;
-    }
+        font-size: 60px;
+        letter-spacing: 5px;
 
-    .image-box {
-        height: 230px;
-    }
-
-    button {
-        padding: 8px 20px;
-        font-size: 13px;
-    }
-
-    .gallery-content {
-        padding: 22px;
-    }
-
-    .gallery-content h2 {
-        font-size: 22px;
-    }
-
-    .gallery-content a {
-        font-size: 15px;
-    }
-}
-
-
-@media (max-width: 320px) {
-
-    nav li {
-        font-size: 11px;
-        padding: 0 4px;
-        letter-spacing: 0;
-    }
-
-    .content {
-        padding: 18px;
-    }
-
-    .content h1 {
-        font-size: 20px;
     }
 
     .content p {
-        font-size: 11px;
+        font-size: 19px;
+        width: 70%;
+        line-height: 1.3;
     }
 
     button {
-        padding: 7px 15px;
-        font-size: 12px;
+        font-size: 18px;
+        padding: 18px 55px;
+        width: 250px;
+
+       
     }
 
-    .image-box {
-        height: 200px;
+    .image-box img {
+        height: 100%;
     }
+
 
     .gallery-section {
-        padding: 25px 15px;
+        padding: 140px 120px;
+        gap: 50px;
+    }
+
+    .gallery-images {
+        width: 50%;
+        gap: 18px;
+    }
+
+    .gallery-images img {
+        height: 285px;
+    }
+
+    #img2 img {
+        height: 600px;
     }
 
     .gallery-content {
-        padding: 18px;
+        width: 45%;
+        padding: 100px;
+        border-radius: 20px;
     }
 
     .gallery-content h2 {
-        font-size: 19px;
-        letter-spacing: 1px;
+        font-size: 30px;
+        line-height: 1.1;
+        letter-spacing: 4px;
     }
 
     .gallery-content a {
-        font-size: 14px;
+        font-size: 30px;
+    }
+}
+
+
+
+
+@media (max-width:1024px) {
+    nav li { font-size: 15px; }
+     nav ul {
+        justify-content: center;
+        padding-left: 0;
+        gap: 25px;
+    }
+    .content h1 { font-size: 40px; }
+    .content p { font-size: 14px; }
+    button { font-size: 15px;width: 250px; }
+    .gallery-content h2 { font-size: 38px; }
+
+    .image-box {
+    flex: 1;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+}
+
+
+@media (max-width:900px) {
+    .hero { flex-direction: column; text-align: center; }
+    .image-box { height: 350px; }
+  
+     nav ul {
+        
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+    .gallery-section { flex-direction: column; }
+    .gallery-images, .gallery-content { width: 100%; }
+    .gallery-content { text-align: center; }
+}
+
+
+@media (max-width:768px) {
+    nav li { font-size: 14px; padding: 0 10px; }
+    .content h1 { font-size: 32px; }
+    .content p { font-size: 13px; }
+    .gallery-content h2 { font-size: 30px; }
+     .menu {
+        display: none;
+    }
+}
+
+
+@media (max-width:600px) {
+    nav li { font-size: 13px; }
+    .content { padding: 30px; }
+    .image-box { height: 300px; }
+    button { padding: 10px 25px; }
+     .gallery-section{
+        margin-top: -10px;
+     }
+    .gallery-images {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        /* width: 100%; */
+    }
+
+    .gallery-images img {
+        width: 300px;
+        height: 250px;
+        object-fit: cover;
+        margin-left: -5px;
+
+    }
+
+    #img2 img {
+        height: 250px; 
+         width: 300px;
+           margin-left: -5px;
+    }
+
+    #img2 {
+        grid-row: auto; 
+    }
+}
+
+
+@media (max-width:425px) {
+    nav ul { flex-direction: column; gap: 8px; }
+    .content h1 { font-size: 28px; margin-left: 10px; }
+     .content p{margin-left: 10px;}
+    .image-box { height: 260px; }
+     button { font-size: 9px; padding: 4px 7px;margin-left: 10px;height: 30px;width: 170px; }
+     .gallery-section{
+        margin-top: -10px;
+     }
+    .gallery-images { grid-template-columns: 1fr; }
+    #img2 { grid-row: auto; }
+      .gallery-images {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        /* width: 100%; */
+    }
+
+    .gallery-images img {
+        width: 200px;
+        height: 150px;
+        object-fit: cover;
+        margin-left: -4px;
+
+    }
+
+    #img2 img {
+        height: 150px; 
+         width: 200px;
+           margin-left: -4px;
+    }
+
+    #img2 {
+        grid-row: auto; 
+    }
+}
+
+
+@media (max-width:375px) {
+    .content h1 { font-size: 10px; }
+    .content p { font-size: 10px; width: 100%; }
+    button { font-size: 11px; padding: 8px 20px;height: 30px;width: 170px; }
+  
+    .gallery-content {
+        padding: 15px;
+    }
+
+    .gallery-content h2 {
+        font-size: 20px;
+        line-height: 1.2;
+    }
+
+    .gallery-content a {
+        font-size: 13px;
+    }
+}
+
+
+@media (max-width:320px) {
+    nav li { font-size: 11px; }
+    .content { padding: 20px; }
+    .content h1 { font-size: 20px; }
+    button { font-size: 12px; padding: 7px 16px; }
+    .gallery-content {
+        padding: 15px;
+    }
+
+    .gallery-content h2 {
+        font-size: 20px;
+        line-height: 1.2;
+    }
+
+    .gallery-content a {
+        font-size: 13px;
     }
 }
